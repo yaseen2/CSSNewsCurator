@@ -1,10 +1,11 @@
 name: Daily Curation
 
 on:
-  schedule:
-    # 12:00 AM UTC is 5:00 AM Pakistan Standard Time (PKT)
-    - cron: '0 0 * * *'
-  workflow_dispatch: # Allows manual trigger from GitHub Actions tab
+  # Disabled: daily scheduled curation is no longer needed.
+  # schedule:
+  #   # 12:00 AM UTC is 5:00 AM Pakistan Standard Time (PKT)
+  #   - cron: '0 0 * * *'
+  workflow_dispatch: # Manual trigger only from GitHub Actions tab
 
 permissions:
   contents: write # Allows the action to push changes back to the repository
